@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recipe Box</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header>
+    <h1>Recipe Box</h1>
+    <p>Save your favourite recipes and find what to cook.</p>
+  </header>
+
+  <main>
+    <section class="panel">
+      <h2>Add a recipe</h2>
+      <form id="recipe-form" novalidate>
+        <label>Name
+          <input id="name" type="text" placeholder="e.g. Tiramisu">
+        </label>
+        <label>Cuisine
+          <input id="cuisine" type="text" placeholder="e.g. Italian">
+        </label>
+        <label>Cooking time
+          <input id="cookTimeMin" type="number" placeholder="30">
+        </label>
+        <label>Ingredients
+          <textarea id="ingredients" rows="3" placeholder="mascarpone, espresso"></textarea>
+        </label>
+        <label class="checkbox">
+          <input id="isVegetarian" type="checkbox"> Vegetarian
+        </label>
+        <button type="submit">Add recipe</button>
+        <p id="form-error" class="error"></p>
+      </form>
+    </section>
+    <section>
+      <div class="toolbar">
+        <h2>Recipes</h2>
+        <label>Cuisine
+          <select id="cuisine-filter">
+            <option value="">All cuisines</option>
+          </select>
+        </label>
+      </div>
+      <p id="list-message"></p>
+      <div id="recipe-list" class="grid"></div>
+    </section>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>

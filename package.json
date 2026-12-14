@@ -1,0 +1,14 @@
+{
+  "name": "recipe-box",
+  "version": "1.0.0",
+  "description": "Save your favourite recipes and find what to cook",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": [],
+  "author": "Zhannel",
+  "license": "ISC"
+}

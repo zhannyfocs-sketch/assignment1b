@@ -1,0 +1,116 @@
+[
+  {
+    "id": "1",
+    "name": "Margherita Pizza",
+    "cuisine": "Italian",
+    "cookTimeMin": 25,
+    "ingredients": [
+      "pizza dough",
+      "tomato sauce",
+      "mozzarella",
+      "fresh basil",
+      "olive oil"
+    ],
+    "isVegetarian": true
+  },
+  {
+    "id": "2",
+    "name": "Spaghetti Carbonara",
+    "cuisine": "Italian",
+    "cookTimeMin": 20,
+    "ingredients": [
+      "spaghetti",
+      "guanciale",
+      "egg yolks",
+      "pecorino romano",
+      "black pepper"
+    ],
+    "isVegetarian": false
+  },
+  {
+    "id": "3",
+    "name": "Mushroom Risotto",
+    "cuisine": "Italian",
+    "cookTimeMin": 45,
+    "ingredients": [
+      "arborio rice",
+      "mushrooms",
+      "vegetable broth",
+      "parmesan",
+      "butter",
+      "onion"
+    ],
+    "isVegetarian": true
+  },
+  {
+    "id": "4",
+    "name": "Ratatouille",
+    "cuisine": "French",
+    "cookTimeMin": 75,
+    "ingredients": [
+      "eggplant",
+      "zucchini",
+      "bell pepper",
+      "tomatoes",
+      "garlic",
+      "herbes de Provence"
+    ],
+    "isVegetarian": true
+  },
+  {
+    "id": "5",
+    "name": "Quiche Lorraine",
+    "cuisine": "French",
+    "cookTimeMin": 60,
+    "ingredients": [
+      "shortcrust pastry",
+      "bacon",
+      "eggs",
+      "heavy cream",
+      "gruyère"
+    ],
+    "isVegetarian": false
+  },
+  {
+    "id": "6",
+    "name": "Coq au Vin",
+    "cuisine": "French",
+    "cookTimeMin": 150,
+    "ingredients": [
+      "chicken thighs",
+      "red wine",
+      "mushrooms",
+      "pearl onions",
+      "bacon",
+      "thyme"
+    ],
+    "isVegetarian": false
+  },
+  {
+    "id": "7",
+    "name": "Käsespätzle",
+    "cuisine": "German",
+    "cookTimeMin": 40,
+    "ingredients": [
+      "flour",
+      "eggs",
+      "emmental cheese",
+      "onions",
+      "butter"
+    ],
+    "isVegetarian": true
+  },
+  {
+    "id": "8",
+    "name": "Bratwurst with Sauerkraut",
+    "cuisine": "German",
+    "cookTimeMin": 30,
+    "ingredients": [
+      "bratwurst sausages",
+      "sauerkraut",
+      "mustard",
+      "potatoes"
+    ],
+    "isVegetarian": false
+  }
+]
