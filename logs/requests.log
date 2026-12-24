@@ -44,3 +44,8 @@
 [2026-12-18T09:27:07.448Z] GET /app.js 200 1ms
 [2026-12-18T09:27:07.618Z] GET /api/recipes 200 2ms
 [2026-12-18T09:27:07.682Z] GET /api/recipes 200 2ms
+[2026-12-24T15:51:25.751Z] GET / 200 12ms
+[2026-12-24T15:51:25.951Z] GET /style.css 200 6ms
+[2026-12-24T15:51:25.955Z] GET /app.js 200 7ms
+[2026-12-24T15:51:26.079Z] GET /api/recipes/stats 200 9ms
+[2026-12-24T15:51:26.081Z] GET /api/recipes?page=1&limit=6&sort=name&order=asc 200 44ms
