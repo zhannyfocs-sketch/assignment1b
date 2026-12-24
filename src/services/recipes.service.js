@@ -59,7 +59,7 @@ export async function list(query) {
 
   const totalItems = items.length;
   return {
-    data: items.slice((page - 1) * limit, page * limit),   // [] when nothing matches
+    data: items.slice((page - 1) * limit, page * limit),
     pagination: { page, limit, totalItems, totalPages: Math.max(1, Math.ceil(totalItems / limit)) },
   };
 }
