@@ -6,12 +6,11 @@ body { margin: 0; font-family: system-ui, sans-serif; background: #f6f4f0; color
 header { background: #8b3a2b; color: #fff; padding: 1.25rem 2rem; }
 header h1 { margin: 0 0 .25rem; }
 .stats { margin: 0; opacity: .9; }
-.stats-detail { margin: .25rem 0 0; opacity: .8; font-size: .85rem; }
 
 main { display: grid; grid-template-columns: 320px 1fr; gap: 2rem; max-width: 1200px; margin: 0 auto; padding: 2rem; }
 @media (max-width: 860px) { main { grid-template-columns: 1fr; } }
 
-.panel, .card, .shopping-result { background: #fff; border-radius: 10px; box-shadow: 0 1px 3px rgba(0,0,0,.08); }
+.panel, .card { background: #fff; border-radius: 10px; box-shadow: 0 1px 3px rgba(0,0,0,.08); }
 .panel { padding: 1.25rem; align-self: start; }
 h2 { margin: 0 0 .75rem; font-size: 1.2rem; }
 
@@ -39,11 +38,6 @@ button.danger:hover:not(:disabled) { background: #a93226; }
 .toolbar input { flex: 1 1 220px; margin: 0; }
 .toolbar select { width: auto; margin: 0; }
 
-.shopping { margin-bottom: .5rem; }
-.shopping-result { padding: 1rem; margin: .5rem 0 1rem; }
-.shopping-result h3 { margin: 0 0 .5rem; font-size: 1rem; }
-.shopping-result ul { margin: 0; padding-left: 1.1rem; font-size: .9rem; }
-
 .status { min-height: 1.2em; margin: .5rem 0; font-size: .9rem; color: #666; }
 .status.error { color: #c0392b; }
 .status.success { color: #2e7d32; }
@@ -54,14 +48,12 @@ button.danger:hover:not(:disabled) { background: #a93226; }
 .meta { margin: 0 0 .5rem; color: #666; font-size: .9rem; }
 .badge { align-self: flex-start; padding: .15rem .5rem; border-radius: 999px; background: #e3f2e1; color: #2e7d32; font-size: .75rem; font-weight: 600; }
 .card ul { margin: .5rem 0 0; padding-left: 1.1rem; font-size: .9rem; }
-.select-row { display: flex; align-items: center; gap: .4rem; font-weight: normal; font-size: .85rem; margin: 0 0 .5rem; }
-.select-row input { margin: 0; }
 .card-actions { margin-top: auto; padding-top: .75rem; display: flex; gap: .5rem; }
 .card-actions button { flex: 1; }
-
-.pagination { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-top: 1rem; }
-#page-info { font-size: .9rem; color: #666; }
 
 .detail { margin-bottom: 1rem; }
 .detail h2 { margin-top: .75rem; }
 .detail .secondary { float: right; }
+
+.pagination { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-top: 1rem; }
+#page-info { font-size: .9rem; color: #666; }

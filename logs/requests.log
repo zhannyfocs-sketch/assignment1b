@@ -49,3 +49,11 @@
 [2026-12-24T15:51:25.955Z] GET /app.js 200 7ms
 [2026-12-24T15:51:26.079Z] GET /api/recipes/stats 200 9ms
 [2026-12-24T15:51:26.081Z] GET /api/recipes?page=1&limit=6&sort=name&order=asc 200 44ms
+[2026-12-24T16:03:28.950Z] GET / 200 19ms
+[2026-12-24T16:03:29.168Z] GET /style.css 200 13ms
+[2026-12-24T16:03:29.184Z] GET /app.js 200 3ms
+[2026-12-24T16:03:29.361Z] GET /api/recipes/stats 304 18ms
+[2026-12-24T16:03:29.480Z] GET /api/recipes?page=1&limit=6&sort=name&order=asc 304 54ms
+[2026-12-24T16:03:35.061Z] GET /api/recipes/12 200 3ms
+[2026-12-24T16:03:45.132Z] GET /api/recipes?page=2&limit=6&sort=name&order=asc 200 5ms
+[2026-12-24T16:03:50.386Z] GET /style.css 304 1ms

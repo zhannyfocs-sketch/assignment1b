@@ -8,9 +8,8 @@
 </head>
 <body>
   <header>
-    <h1> Recipe Box</h1>
+    <h1>Recipe Box</h1>
     <p id="stats" class="stats">Loading statistics…</p>
-    <p id="cuisine-breakdown" class="stats-detail"></p>
   </header>
 
   <main>
@@ -33,7 +32,7 @@
           <input id="isVegetarian" type="checkbox"> Vegetarian
         </label>
         <div class="actions">
-          <button type="submit" id="submit-btn">Add a recipe</button>
+          <button type="submit" id="submit-btn">Add recipe</button>
           <button type="button" id="cancel-btn" class="secondary" hidden>Cancel</button>
         </div>
         <ul id="form-errors" class="error-list"></ul>
@@ -54,11 +53,6 @@
           <option value="desc">Descending</option>
         </select>
       </div>
-
-      <div class="shopping">
-        <button id="shopping-btn" type="button" disabled>Make shopping list</button>
-      </div>
-      <div id="shopping-result" class="shopping-result" hidden></div>
 
       <div id="detail" class="panel detail" hidden></div>
 

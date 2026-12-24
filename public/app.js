@@ -9,12 +9,9 @@ const state = {
   sort: 'name',
   order: 'asc',
   editingId: null,
-  selected: new Set(),
 };
 
-// ---------- Helpers ----------
 const $ = (id) => document.getElementById(id);
-
 
 function el(tag, className, text) {
   const node = document.createElement(tag);
@@ -45,12 +42,9 @@ async function loadStats() {
     const s = await res.json();
     $('stats').textContent =
       `${s.totalRecipes} recipes · ${s.vegetarian} vegetarian · average ${s.averageCookTimeMin} min`;
-    $('cuisine-breakdown').textContent =
-      Object.entries(s.byCuisine).map(([c, n]) => `${c}: ${n}`).join(' · ');
   } catch (err) {
     console.error(err);
     $('stats').textContent = 'Statistics unavailable';
-    $('cuisine-breakdown').textContent = '';
   }
 }
 
@@ -71,7 +65,6 @@ async function loadRecipes() {
     const res = await fetch(`/api/recipes?${params}`);
     const body = await readJson(res);
     if (!res.ok) throw new Error(body.message ?? `Server error ${res.status}`);
-
     if (body.data.length === 0 && state.page > 1) {
       state.page = body.pagination.totalPages;
       return loadRecipes();
@@ -103,20 +96,7 @@ function renderRecipes({ data, pagination }) {
 
 function recipeCard(recipe) {
   const card = el('article', 'card');
-
-  const pick = el('label', 'select-row');
-  const check = el('input');
-  check.type = 'checkbox';
-  check.checked = state.selected.has(recipe.id);
-  check.addEventListener('change', () => {
-    if (check.checked) state.selected.add(recipe.id);
-    else state.selected.delete(recipe.id);
-    updateShoppingButton();
-  });
-  pick.append(check, el('span', '', 'Add to shopping list'));
-
   card.append(
-    pick,
     el('h3', '', recipe.name),
     el('p', 'meta', `${recipe.cuisine} · ${recipe.cookTimeMin} min`)
   );
@@ -178,7 +158,7 @@ function readForm() {
   return {
     name: $('name').value,
     cuisine: $('cuisine').value,
-    cookTimeMin: Number($('cookTimeMin').value),       // an empty field becomes 0, and the server rejects it
+    cookTimeMin: Number($('cookTimeMin').value),
     ingredients: $('ingredients').value.split(',').map((s) => s.trim()).filter(Boolean),
     isVegetarian: $('isVegetarian').checked,
   };
@@ -265,49 +245,14 @@ async function deleteRecipe(recipe) {
       throw new Error(`Server error ${res.status}`);
     }
 
-    state.selected.delete(recipe.id);
     $('detail').hidden = true;
     if (state.editingId === recipe.id) resetForm();
-    updateShoppingButton();
     await Promise.all([loadStats(), loadRecipes()]);
   } catch (err) {
     console.error(err);
     setStatus(`Could not delete: ${err.message}`, 'error');
   }
 }
-
-function updateShoppingButton() {
-  const count = state.selected.size;
-  $('shopping-btn').textContent = `Make shopping list (${count} selected)`;
-  $('shopping-btn').disabled = count === 0;
-}
-
-$('shopping-btn').addEventListener('click', async () => {
-  const result = $('shopping-result');
-  try {
-    const res = await fetch('/api/recipes/shopping-list', {
-      method: 'POST',
-      headers: JSON_HEADERS,
-      body: JSON.stringify({ ids: [...state.selected] }),
-    });
-    const body = await readJson(res);
-    if (!res.ok) throw new Error(body.message ?? `Server error ${res.status}`);
-
-    result.replaceChildren(
-      el('h3', '', `Shopping list for: ${body.recipes.join(', ')}`)
-    );
-    const list = el('ul');
-    for (const entry of body.items) {
-      list.append(el('li', '', `${entry.item} (${entry.usedIn.join(', ')})`));
-    }
-    result.append(list);
-    result.hidden = false;
-  } catch (err) {
-    console.error(err);
-    result.hidden = true;
-    setStatus(`Could not make the shopping list: ${err.message}`, 'error');
-  }
-});
 
 let searchTimer;
 $('search').addEventListener('input', () => {
@@ -334,6 +279,5 @@ $('next').addEventListener('click', () => { state.page += 1; loadRecipes(); });
 
 fillSelect($('cuisine'), CUISINES, 'Choose a cuisine');
 fillSelect($('cuisine-filter'), CUISINES, 'All cuisines');
-updateShoppingButton();
 loadStats();
 loadRecipes();
