@@ -3,51 +3,76 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Recipe Box</title>
+  <title>Recipe Box Dashboard</title>
   <link rel="stylesheet" href="/style.css">
 </head>
 <body>
   <header>
-    <h1>Recipe Box</h1>
-    <p>Save your favourite recipes and find what to cook.</p>
+    <h1> Recipe Box</h1>
+    <p id="stats" class="stats">Loading statistics…</p>
+    <p id="cuisine-breakdown" class="stats-detail"></p>
   </header>
 
   <main>
     <section class="panel">
-      <h2>Add a recipe</h2>
+      <h2 id="form-title">Add a recipe</h2>
       <form id="recipe-form" novalidate>
         <label>Name
-          <input id="name" type="text" placeholder="e.g. Tiramisu">
+          <input id="name" type="text" maxlength="100" placeholder="e.g. Tiramisu">
         </label>
         <label>Cuisine
-          <input id="cuisine" type="text" placeholder="e.g. Italian">
+          <select id="cuisine"></select>
         </label>
         <label>Cooking time
-          <input id="cookTimeMin" type="number" placeholder="30">
+          <input id="cookTimeMin" type="number" min="1" max="1440" placeholder="30">
         </label>
         <label>Ingredients
-          <textarea id="ingredients" rows="3" placeholder="mascarpone, espresso"></textarea>
+          <textarea id="ingredients" rows="3" placeholder="mascarpone, ladyfingers, espresso"></textarea>
         </label>
         <label class="checkbox">
           <input id="isVegetarian" type="checkbox"> Vegetarian
         </label>
-        <button type="submit">Add recipe</button>
-        <p id="form-error" class="error"></p>
+        <div class="actions">
+          <button type="submit" id="submit-btn">Add a recipe</button>
+          <button type="button" id="cancel-btn" class="secondary" hidden>Cancel</button>
+        </div>
+        <ul id="form-errors" class="error-list"></ul>
       </form>
     </section>
+
     <section>
       <div class="toolbar">
-        <h2>Recipes</h2>
-        <label>Cuisine
-          <select id="cuisine-filter">
-            <option value="">All cuisines</option>
-          </select>
-        </label>
+        <input id="search" type="search" placeholder="Search by name or ingredient…">
+        <select id="cuisine-filter" aria-label="Filter by cuisine"></select>
+        <select id="sort" aria-label="Sort by">
+          <option value="name">Name</option>
+          <option value="cookTimeMin">Cook time</option>
+          <option value="cuisine">Cuisine</option>
+        </select>
+        <select id="order" aria-label="Sort direction">
+          <option value="asc">Ascending</option>
+          <option value="desc">Descending</option>
+        </select>
       </div>
-      <p id="list-message"></p>
+
+      <div class="shopping">
+        <button id="shopping-btn" type="button" disabled>Make shopping list</button>
+      </div>
+      <div id="shopping-result" class="shopping-result" hidden></div>
+
+      <div id="detail" class="panel detail" hidden></div>
+
+      <p id="status" class="status" role="status"></p>
       <div id="recipe-list" class="grid"></div>
+
+      <nav class="pagination">
+        <button id="prev" type="button" class="secondary">Previous</button>
+        <span id="page-info"></span>
+        <button id="next" type="button" class="secondary">Next</button>
+      </nav>
     </section>
   </main>
+
   <script src="/app.js"></script>
 </body>
 </html>

@@ -1,116 +1,22 @@
 [
-  {
-    "id": "1",
-    "name": "Margherita Pizza",
-    "cuisine": "Italian",
-    "cookTimeMin": 25,
-    "ingredients": [
-      "pizza dough",
-      "tomato sauce",
-      "mozzarella",
-      "fresh basil",
-      "olive oil"
-    ],
-    "isVegetarian": true
-  },
-  {
-    "id": "2",
-    "name": "Spaghetti Carbonara",
-    "cuisine": "Italian",
-    "cookTimeMin": 20,
-    "ingredients": [
-      "spaghetti",
-      "guanciale",
-      "egg yolks",
-      "pecorino romano",
-      "black pepper"
-    ],
-    "isVegetarian": false
-  },
-  {
-    "id": "3",
-    "name": "Mushroom Risotto",
-    "cuisine": "Italian",
-    "cookTimeMin": 45,
-    "ingredients": [
-      "arborio rice",
-      "mushrooms",
-      "vegetable broth",
-      "parmesan",
-      "butter",
-      "onion"
-    ],
-    "isVegetarian": true
-  },
-  {
-    "id": "4",
-    "name": "Ratatouille",
-    "cuisine": "French",
-    "cookTimeMin": 75,
-    "ingredients": [
-      "eggplant",
-      "zucchini",
-      "bell pepper",
-      "tomatoes",
-      "garlic",
-      "herbes de Provence"
-    ],
-    "isVegetarian": true
-  },
-  {
-    "id": "5",
-    "name": "Quiche Lorraine",
-    "cuisine": "French",
-    "cookTimeMin": 60,
-    "ingredients": [
-      "shortcrust pastry",
-      "bacon",
-      "eggs",
-      "heavy cream",
-      "gruyère"
-    ],
-    "isVegetarian": false
-  },
-  {
-    "id": "6",
-    "name": "Coq au Vin",
-    "cuisine": "French",
-    "cookTimeMin": 150,
-    "ingredients": [
-      "chicken thighs",
-      "red wine",
-      "mushrooms",
-      "pearl onions",
-      "bacon",
-      "thyme"
-    ],
-    "isVegetarian": false
-  },
-  {
-    "id": "7",
-    "name": "Käsespätzle",
-    "cuisine": "German",
-    "cookTimeMin": 40,
-    "ingredients": [
-      "flour",
-      "eggs",
-      "emmental cheese",
-      "onions",
-      "butter"
-    ],
-    "isVegetarian": true
-  },
-  {
-    "id": "8",
-    "name": "Bratwurst with Sauerkraut",
-    "cuisine": "German",
-    "cookTimeMin": 30,
-    "ingredients": [
-      "bratwurst sausages",
-      "sauerkraut",
-      "mustard",
-      "potatoes"
-    ],
-    "isVegetarian": false
-  }
+  { "id": "1", "name": "Margherita Pizza", "cuisine": "Italian", "cookTimeMin": 25, "ingredients": ["pizza dough", "tomato sauce", "mozzarella", "fresh basil", "olive oil"], "isVegetarian": true },
+  { "id": "2", "name": "Spaghetti Carbonara", "cuisine": "Italian", "cookTimeMin": 20, "ingredients": ["spaghetti", "guanciale", "egg yolks", "pecorino romano", "black pepper"], "isVegetarian": false },
+  { "id": "3", "name": "Mushroom Risotto", "cuisine": "Italian", "cookTimeMin": 45, "ingredients": ["arborio rice", "mushrooms", "vegetable broth", "parmesan", "butter", "onion"], "isVegetarian": true },
+  { "id": "4", "name": "Ratatouille", "cuisine": "French", "cookTimeMin": 75, "ingredients": ["eggplant", "zucchini", "bell pepper", "tomatoes", "garlic", "herbes de Provence"], "isVegetarian": true },
+  { "id": "5", "name": "Quiche Lorraine", "cuisine": "French", "cookTimeMin": 60, "ingredients": ["shortcrust pastry", "bacon", "eggs", "heavy cream", "gruyère"], "isVegetarian": false },
+  { "id": "6", "name": "Coq au Vin", "cuisine": "French", "cookTimeMin": 150, "ingredients": ["chicken thighs", "red wine", "mushrooms", "pearl onions", "bacon", "thyme"], "isVegetarian": false },
+  { "id": "7", "name": "Käsespätzle", "cuisine": "German", "cookTimeMin": 40, "ingredients": ["flour", "eggs", "emmental cheese", "onions", "butter"], "isVegetarian": true },
+  { "id": "8", "name": "Bratwurst with Sauerkraut", "cuisine": "German", "cookTimeMin": 30, "ingredients": ["bratwurst sausages", "sauerkraut", "mustard", "potatoes"], "isVegetarian": false },
+  { "id": "9", "name": "Miso Ramen", "cuisine": "Japanese", "cookTimeMin": 40, "ingredients": ["ramen noodles", "miso paste", "pork broth", "green onion", "soft-boiled egg"], "isVegetarian": false },
+  { "id": "10", "name": "Vegetable Tempura", "cuisine": "Japanese", "cookTimeMin": 35, "ingredients": ["mixed vegetables", "tempura flour", "ice water", "vegetable oil", "soy sauce"], "isVegetarian": true },
+  { "id": "11", "name": "Chicken Teriyaki", "cuisine": "Japanese", "cookTimeMin": 25, "ingredients": ["chicken thighs", "soy sauce", "mirin", "sugar", "rice"], "isVegetarian": false },
+  { "id": "12", "name": "Beshbarmak", "cuisine": "Kazakh", "cookTimeMin": 180, "ingredients": ["horse meat", "flat noodles", "onion", "broth"], "isVegetarian": false },
+  { "id": "13", "name": "Plov", "cuisine": "Kazakh", "cookTimeMin": 120, "ingredients": ["rice", "carrots", "onion", "lamb", "cumin", "garlic"], "isVegetarian": false },
+  { "id": "14", "name": "Manti", "cuisine": "Kazakh", "cookTimeMin": 90, "ingredients": ["flour", "ground beef", "onion", "pumpkin", "butter"], "isVegetarian": false },
+  { "id": "15", "name": "Tacos al Pastor", "cuisine": "Mexican", "cookTimeMin": 50, "ingredients": ["pork shoulder", "pineapple", "corn tortillas", "achiote", "onion", "cilantro"], "isVegetarian": false },
+  { "id": "16", "name": "Guacamole", "cuisine": "Mexican", "cookTimeMin": 10, "ingredients": ["avocado", "lime", "red onion", "cilantro", "salt"], "isVegetarian": true },
+  { "id": "17", "name": "Chana Masala", "cuisine": "Indian", "cookTimeMin": 40, "ingredients": ["chickpeas", "tomatoes", "onion", "ginger", "garam masala", "rice"], "isVegetarian": true },
+  { "id": "18", "name": "Butter Chicken", "cuisine": "Indian", "cookTimeMin": 50, "ingredients": ["chicken", "butter", "tomato puree", "cream", "garam masala", "garlic"], "isVegetarian": false },
+  { "id": "19", "name": "Kung Pao Chicken", "cuisine": "Chinese", "cookTimeMin": 25, "ingredients": ["chicken breast", "peanuts", "dried chili", "soy sauce", "vinegar", "scallions"], "isVegetarian": false },
+  { "id": "20", "name": "Vegetable Fried Rice", "cuisine": "Chinese", "cookTimeMin": 20, "ingredients": ["cooked rice", "eggs", "carrots", "peas", "soy sauce", "scallions"], "isVegetarian": true }
 ]
